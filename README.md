@@ -11,7 +11,7 @@ It explains concepts in simple language, step by step, using examples and analog
 ## Who it is for
 
 - Beginners
-- Students without a technical background
+- Anyone who wants to start learning machine learning from zero
 - People who want to understand machine learning before learning code
 
 ## Try the GPT
